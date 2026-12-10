@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply Now — PROTECHY TECHNOLOGY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="apply.css" />
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path d="M6 8H26C31.5228 8 36 12.4772 36 18C36 23.5228 31.5228 28 26 28H18V35H11V15H6V8Z" fill="url(#logoGrad)" />
+            <circle cx="25" cy="18" r="4" fill="#fff" />
+            <defs>
+              <linearGradient id="logoGrad" x1="6" y1="8" x2="36" y2="35" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#7B4DFF" />
+                <stop offset="1" stop-color="#3B1296" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <strong>PROTECHY</strong>
+          <small>TECHNOLOGY</small>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-item">Home</a>
+        <a href="index.html#about" class="nav-item">About</a>
+        <a href="programmes.html" class="nav-item active">Programmes</a>
+        <a href="index.html#events" class="nav-item">Past events</a>
+        <a href="#partner" class="nav-item mobile-only">Partner with us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#partner" class="btn btn-outline-purple partner-btn">Partner with us</a>
+        <a href="apply.html" class="btn btn-purple">Apply Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Open Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="apply-hero">
+    <div class="hero-glow"></div>
+    <div class="container apply-hero-inner">
+      <a href="programmes.html" class="back-link reveal-up">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+          <path d="M19 12H5M12 19l-7-7 7-7" />
+        </svg>
+        <span>All programmes</span>
+      </a>
+
+      <div class="apply-hero-text reveal-up" style="--delay: 0.08s">
+        <h1>Take your next step.</h1>
+        <p>Share your details and programme of interest. The team will confirm availability and next steps.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== APPLICATION FORM + SIDEBAR ==================== -->
+  <main class="apply-section">
+    <div class="container apply-layout">
+      <!-- Left Main Form Card -->
+      <div class="form-card reveal-left">
+        <div class="form-head">
+          <h2>Your details</h2>
+          <p>Required fields are marked *. For children, a parent or guardian should complete this form.</p>
+        </div>
+
+        <form id="applicationForm" novalidate>
+          <!-- 2x2 Input Grid -->
+          <div class="input-grid">
+            <div class="field">
+              <label for="fullName">Full name *</label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Enter full name"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="email">Email address *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone number *</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter phone number"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="applicantRole">I am applying as *</label>
+              <div class="select-wrap">
+                <select id="applicantRole" name="applicantRole" required>
+                  <option value="" disabled selected>Learner / Parent or guardian</option>
+                  <option value="Learner">Learner</option>
+                  <option value="Parent or guardian">Parent or guardian</option>
+                </select>
+                <svg class="select-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Programme Selection -->
+          <div class="programme-picker">
+            <h3>Choose a programme</h3>
+            <label class="group-label">Choose your programme of interest *</label>
+
+            <div class="pill-group" role="radiogroup" aria-label="Choose your programme of interest">
+              <button type="button" class="prog-pill active" data-programme="FIN KIDS" aria-pressed="true">FIN KIDS</button>
+              <button type="button" class="prog-pill" data-programme="TEKkids" aria-pressed="false">TEKkids</button>
+              <button type="button" class="prog-pill" data-programme="Protech Upskill" aria-pressed="false">Protech Upskill</button>
+              <button type="button" class="prog-pill" data-programme="Protech Build" aria-pressed="false">Protech Build</button>
+            </div>
+
+            <div class="field">
+              <label for="selectedProgramme">Selected programme</label>
+              <input
+                type="text"
+                id="selectedProgramme"
+                name="selectedProgramme"
+                value="FIN KIDS"
+                readonly
+              />
+            </div>
+
+            <div class="field">
+              <label for="note">Tell us what you're looking for</label>
+              <textarea
+                id="note"
+                name="note"
+                rows="4"
+                placeholder="Add a short note (optional)"
+              ></textarea>
+            </div>
+          </div>
+
+          <!-- Consent Checkbox -->
+          <label class="checkbox-field" for="consent">
+            <input type="checkbox" id="consent" name="consent" required />
+            <span>
+              I agree to be contacted about this programme and have read the
+              <a href="#privacy">Privacy Policy</a>.
+            </span>
+          </label>
+
+          <!-- Validation / Status Feedback -->
+          <div class="form-status" id="formStatus" aria-live="polite"></div>
+
+          <!-- Submit & Back Buttons -->
+          <div class="form-actions">
+            <button type="submit" class="btn btn-purple btn-submit">Submit application</button>
+            <a href="programmes.html" class="btn btn-outline-purple btn-back">Back to programmes</a>
+          </div>
+
+          <p class="prototype-note">Prototype form — no personal information is sent or stored.</p>
+        </form>
+      </div>
+
+      <!-- Right Sidebar Card -->
+      <aside class="info-sidebar reveal-right">
+        <h3>Good to know</h3>
+        <p>
+          Confirmed: programme names, descriptions, categories and audiences.
+        </p>
+        <p>
+          To be confirmed: duration, fees, curriculum, learning format, eligibility details and schedules.
+        </p>
+        <div class="sidebar-contact">
+          <strong>Questions?</strong>
+          <a href="mailto:protechyx@gmail.com">protechyx@gmail.com</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M6 8H26C31.5228 8 36 12.4772 36 18C36 23.5228 31.5228 28 26 28H18V35H11V15H6V8Z" fill="#632CEB" />
+              <circle cx="25" cy="18" r="4" fill="#fff" />
+            </svg>
+          </div>
+          <div class="logo-text">
+            <strong>PROTECHY</strong>
+            <small>TECHNOLOGY</small>
+          </div>
+        </a>
+        <p class="footer-bio">
+          Empowering the next generation of tech leaders through accessible, high quality computer science education
+        </p>
+        <div class="footer-socials">
+          <a href="#facebook" class="soc-btn fb" aria-label="Facebook">f</a>
+          <a href="#instagram" class="soc-btn ig" aria-label="Instagram">ig</a>
+          <a href="#twitter" class="soc-btn tw" aria-label="X">𝕏</a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>For Students</h4>
+        <ul>
+          <li><a href="programmes.html">All Programmes</a></li>
+          <li><a href="apply.html">Apply Now</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>About</h4>
+        <ul>
+          <li><a href="index.html#about">Our Mission</a></li>
+          <li><a href="#partner">Partner With Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="mailto:protechyx@gmail.com">protechyx@gmail.com</a></li>
+          <li><a href="#">Partner With Us</a></li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="apply.js"></script>
+</body>
+</html>

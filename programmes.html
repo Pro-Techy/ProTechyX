@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programmes · Discover — PROTECHY TECHNOLOGY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="programmes.css" />
+</head>
+<body>
+
+<!-- ==================== NAVBAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path d="M6 8H26C31.5228 8 36 12.4772 36 18C36 23.5228 31.5228 28 26 28H18V35H11V15H6V8Z" fill="url(#logoGrad)" />
+            <circle cx="25" cy="18" r="4" fill="#fff" />
+            <defs>
+              <linearGradient id="logoGrad" x1="6" y1="8" x2="36" y2="35" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#7B4DFF" />
+                <stop offset="1" stop-color="#3B1296" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <strong>PROTECHY</strong>
+          <small>TECHNOLOGY</small>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-item">Home</a>
+        <a href="index.html#about" class="nav-item">About</a>
+        <a href="programmes.html" class="nav-item active">Programmes</a>
+        <div class="dropdown">
+          <button type="button" class="drop-btn" aria-expanded="false">
+            For Students
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="dropdown-menu">
+            <a href="programmes.html">Explore Programmes</a>
+            <a href="apply.html">Apply Now</a>
+            <a href="index.html#events">Upcoming Events</a>
+            <a href="index.html#testimonials">Student Impact</a>
+          </div>
+        </div>
+        <a href="index.html#events" class="nav-item">Past events</a>
+        <a href="#partner" class="nav-item mobile-only">Partner with us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#partner" class="btn btn-outline-purple partner-btn">Partner with us</a>
+        <a href="apply.html" class="btn btn-purple">Apply Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Open Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="prog-hero">
+    <div class="hero-glow"></div>
+    <div class="container prog-hero-grid">
+      <div class="prog-hero-text reveal-left">
+        <span class="hero-eyebrow">PROTECHY PROGRAMMES</span>
+        <h1>
+          Big ideas.<br />
+          Brighter futures.
+        </h1>
+        <p class="hero-sub">
+          Explore programmes created for different stages of your journey, to equip you early for future opportunities.
+        </p>
+        <a href="#programmes-list" class="btn btn-hero">
+          <span>Explore programmes</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="prog-hero-media reveal-right">
+        <div class="hero-card-frame">
+          <img
+            src="images/image 4.png"
+            alt="Students learning together on laptops"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROGRAMMES GRID ==================== -->
+  <section class="section" id="programmes-list">
+    <div class="container">
+      <div class="prog-section-head reveal-up">
+        <div>
+          <h2 class="section-heading">A programme for your next chapter.</h2>
+          <p class="section-sub">Choose a path that matches where you are and where you're going.</p>
+        </div>
+        <span class="prog-count">PROGRAMMES</span>
+      </div>
+
+      <div class="prog-grid">
+        <!-- Card 01: FIN KIDS -->
+        <article class="prog-card reveal-up" style="--delay: 0.05s">
+          <div class="prog-card-banner banner-gold">
+            <div class="banner-meta">
+              <span class="prog-num">01</span>
+              <span class="prog-cat">Financial Education</span>
+            </div>
+            <img
+              src="images/image 6.png"
+              alt="FIN KIDS Student"
+              class="banner-cutout"
+            />
+          </div>
+          <div class="prog-card-body">
+            <span class="prog-tag">FINANCIAL EDUCATION</span>
+            <h3>FIN KIDS</h3>
+            <p>
+              Helping kids & teens develop financial literacy and understand money management from an early age.
+            </p>
+            <div class="prog-audience">Kids &amp; Teens</div>
+            <div class="prog-card-footer">
+              <span class="cohort-status">Course Details: To Be Confirmed</span>
+              <a href="programme-detail.html?id=fin-kids" class="btn btn-purple btn-card">Explore Programme</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 02: TEKkids -->
+        <article class="prog-card reveal-up" style="--delay: 0.15s">
+          <div class="prog-card-banner banner-lavender">
+            <div class="banner-meta">
+              <span class="prog-num">02</span>
+              <span class="prog-cat">Technology Education</span>
+            </div>
+            <img
+              src="images/image 6.png"
+              alt="TEKkids Student"
+              class="banner-cutout"
+            />
+          </div>
+          <div class="prog-card-body">
+            <span class="prog-tag">TECH FOUNDATIONS</span>
+            <h3>TEKkids</h3>
+            <p>
+              Introducing kids & teens to technology through engaging, practical & age-appropriate learning experiences.
+            </p>
+            <div class="prog-audience">Kids &amp; Teens</div>
+            <div class="prog-card-footer">
+              <span class="cohort-status">Course Details: To Be Confirmed</span>
+              <a href="programme-detail.html?id=tekkids" class="btn btn-purple btn-card">Explore Programme</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 03: Protech Upskill -->
+        <article class="prog-card reveal-up" style="--delay: 0.25s">
+          <div class="prog-card-banner banner-lavender">
+            <div class="banner-meta">
+              <span class="prog-num">03</span>
+              <span class="prog-cat">Technology &amp; Skills</span>
+            </div>
+            <img
+              src="images/PROTECHY_HOMEPAGE_IMAGE-removebg-preview_1-removebg-preview.png"
+              alt="Protech Upskill Student"
+              class="banner-cutout cutout-wide"
+            />
+          </div>
+          <div class="prog-card-body">
+            <span class="prog-tag">TECHNOLOGY SKILLS</span>
+            <h3>Protech Upskill</h3>
+            <p>
+              Equipping students with relevant technology skills and practical experience to prepare them for future opportunities.
+            </p>
+            <div class="prog-audience">For Students &amp; Young Adults</div>
+            <div class="prog-card-footer">
+              <span class="cohort-status">Course Details: To Be Confirmed</span>
+              <a href="/programme-detail.html?id=protech-upskill" class="btn btn-purple btn-card">Explore Programme</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 04: Protech Build -->
+        <article class="prog-card reveal-up" style="--delay: 0.35s">
+          <div class="prog-card-banner banner-gold">
+            <div class="banner-meta">
+              <span class="prog-num">04</span>
+              <span class="prog-cat">Professional Development</span>
+            </div>
+            <img
+              src="images/image 4.png"
+              alt="Protech Build Collaboration"
+              class="banner-photo-inset"
+            />
+          </div>
+          <div class="prog-card-body">
+            <span class="prog-tag">PROJECT DEVELOPMENT</span>
+            <h3>Protech Build</h3>
+            <p>
+              Supporting learners in developing skills, building confidence and preparing for career opportunities
+            </p>
+            <div class="prog-audience">Aspiring professionals &amp; career-focused learners.</div>
+            <div class="prog-card-footer">
+              <span class="cohort-status"> Course Details: To Be Confirmed</span>
+              <a href="programme-detail.html?id=protech-build" class="btn btn-purple btn-card">Explore Programme</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SPACE TO LEARN (VALUE PROPS) ==================== -->
+  <section class="section bg-lavender">
+    <div class="container">
+      <div class="reveal-up">
+        <span class="eyebrow-left">MORE THAN LEARNING</span>
+        <h2 class="section-heading">Space to learn. People to grow with.</h2>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card reveal-up" style="--delay: 0.05s">
+          <h3>Practical learning.</h3>
+          <p>Build knowledge through relevant hands-on, learning experiences.</p>
+        </div>
+        <div class="pillar-card reveal-up" style="--delay: 0.15s">
+          <h3>A supportive community.</h3>
+          <p>Connect with a learning community that is rooting for your next step.</p>
+        </div>
+        <div class="pillar-card reveal-up" style="--delay: 0.25s">
+          <h3>Your journey matters.</h3>
+          <p>Explore a programme that speaks to your audience and ambitions</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== HOW IT WORKS (STEPS) ==================== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-heading reveal-up">Start with curiosity. Move with clarity.</h2>
+
+      <div class="steps-grid">
+        <div class="step-item reveal-up" style="--delay: 0.05s">
+          <span class="step-label">01 / Explore</span>
+          <p>Find a programme for your stage of learning.</p>
+        </div>
+        <div class="step-item reveal-up" style="--delay: 0.15s">
+          <span class="step-label">02 / Get the details</span>
+          <p>Review the audience and confirmed information.</p>
+        </div>
+        <div class="step-item reveal-up" style="--delay: 0.25s">
+          <span class="step-label">03 / Take the next step</span>
+          <p>Apply or ask the team about details still to be confirmed</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== COMMUNITY TESTIMONIALS ==================== -->.
+  <section class="section bg-soft" id="community">
+    <div class="container">
+      <div class="reveal-up">
+        <span class="eyebrow-left">REAL PEOPLE. REAL IMPACT.</span>
+        <h2 class="section-heading">From our wider learning community.</h2>
+        <p class="section-sub">Existing community feedback; not a programme-specific endorsement.</p>
+      </div>
+
+      <div class="quotes-grid">
+        <article class="quote-card reveal-up" style="--delay: 0.08s">
+          <p class="quote-text">
+            "The course gave a wide view through the eyes of a Product Manager. It's a 10 over 10!.."
+          </p>
+          <div class="quote-author">
+            <strong>Fakeye Ayodeji</strong>
+            <span>Program Graduate</span>
+          </div>
+        </article>
+
+        <article class="quote-card reveal-up" style="--delay: 0.18s">
+          <p class="quote-text">
+            "I was able to understand the basic rudiments of a product manager. I love the new experience though, also find it interesting whenever the facilitator use my name for an example."
+          </p>
+          <div class="quote-author">
+            <strong>Ibitoye Daniel</strong>
+            <span>Program Participant</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ SECTION ==================== -->
+  <section class="section" id="faq">
+    <div class="container">
+      <h2 class="section-heading reveal-up">A little more clarity.</h2>
+
+      <div class="faq-list">
+        <div class="faq-item active reveal-up" style="--delay: 0.05s">
+          <button class="faq-trigger" aria-expanded="true">
+            <span>Who can join?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>
+              FIN KIDS and TEKkids are for children. Protech Upskill is for students and young leaders. Protech Build is for aspiring professionals and career-focused learners. Specific eligibilty is to be confirmed.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item active reveal-up" style="--delay: 0.12s">
+          <button class="faq-trigger" aria-expanded="true">
+            <span>How long is each programme?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Duration, schedules and learning formats are to be confirmed for each programme.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item active reveal-up" style="--delay: 0.19s">
+          <button class="faq-trigger" aria-expanded="true">
+            <span>What are the fees?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Fees and any payment arrangements are to be confirmed. No price has been announced in this catalogue.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item active reveal-up" style="--delay: 0.26s">
+          <button class="faq-trigger" aria-expanded="true">
+            <span>How do I apply?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Choose a programme and select Apply Now. The application collects your details; the Protechy team will comfirm programme information & next steps.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BOTTOM CTA STRIP ==================== -->
+  <section class="cta-strip" id="apply">
+    <div class="container cta-strip-inner reveal-up">
+      <div class="cta-strip-text">
+        <h2>Your next chapter starts here.</h2>
+        <p>Explore the programmes. Find the path that fits you.</p>
+      </div>
+      <a href="index.html#apply" class="btn btn-white">Apply Now</a>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M6 8H26C31.5228 8 36 12.4772 36 18C36 23.5228 31.5228 28 26 28H18V35H11V15H6V8Z" fill="#632CEB" />
+              <circle cx="25" cy="18" r="4" fill="#fff" />
+            </svg>
+          </div>
+          <div class="logo-text">
+            <strong>PROTECHY</strong>
+            <small>TECHNOLOGY</small>
+          </div>
+        </a>
+        <p class="footer-bio">
+          Empowering the next generation of tech leaders through accessible, high quality computer science education.
+        </p>
+
+        <div class="footer-socials">
+          <a href="#facebook" class="soc-btn fb" aria-label="Facebook">f</a>
+          <a href="#instagram" class="soc-btn ig" aria-label="Instagram">ig</a>
+          <a href="#twitter" class="soc-btn tw" aria-label="X">𝕏</a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>For Students</h4>
+        <ul>
+          <li><a href="programmes.html">All Programmes</a></li>
+          <li><a href="apply.html">Apply Now</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>About</h4>
+        <ul>
+          <li><a href="index.html#about">Our Mission</a></li>
+          <li><a href="index.html#founders">Partner With Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="mailto:protechyx@gmail.com">protechyx@gmail.com</a></li>
+          <li><a href="#">Partner With Us</a></li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="programmes.js"></script>
+</body>
+</html>
