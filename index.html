@@ -56,7 +56,7 @@
 
       <div class="nav-actions">
         <a href="#partner" class="btn btn-outline-purple partner-btn">Partner with us</a>
-        <a href="/apply.html" class="btn btn-purple">Apply Now</a>
+        <a href="apply.html" class="btn btn-purple">Apply Now</a>
         <button class="hamburger" id="hamburger" aria-label="Open Menu" aria-expanded="false">
           <span></span>
           <span></span>
@@ -235,7 +235,7 @@
         <!-- Card 1 -->
         <article class="review-card reveal-up" style="--delay: 0.05s">
           <div class="review-top">
-            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80" alt="Gabriel Aborisade" class="rev-avatar" />
+            <img src="" alt="Gabriel Aborisade" class="rev-avatar" />
             <div class="rev-user">
               <h4>Gabriel Aborisade</h4>
               <span>Product Management Graduate</span>
@@ -252,7 +252,7 @@
         <!-- Card 2 -->
         <article class="review-card reveal-up" style="--delay: 0.15s">
           <div class="review-top">
-            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80" alt="Fakeye Ayodeji" class="rev-avatar" />
+            <img src="" alt="Fakeye Ayodeji" class="rev-avatar" />
             <div class="rev-user">
               <h4>Fakeye Ayodeji</h4>
               <span>Program Graduate</span>
@@ -268,7 +268,7 @@
         <!-- Card 3 -->
         <article class="review-card reveal-up" style="--delay: 0.25s">
           <div class="review-top">
-            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=160&q=80" alt="Oluwadamilola Olorunnisomo" class="rev-avatar" />
+            <img src="" alt="Oluwadamilola Olorunnisomo" class="rev-avatar" />
             <div class="rev-user">
               <h4>Oluwadamilola Olorunnisomo</h4>
               <span>Program Graduate</span>
@@ -284,7 +284,7 @@
         <!-- Card 4 -->
         <article class="review-card reveal-up" style="--delay: 0.35s">
           <div class="review-top">
-            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt="Adeleye Daniel" class="rev-avatar" />
+            <img src="" alt="Adeleye Daniel" class="rev-avatar" />
             <div class="rev-user">
               <h4>Adeleye Daniel</h4>
               <span>Program Participant</span>
@@ -409,8 +409,8 @@
           Empowering the next generation of tech leaders through accessible, high quality computer science education.
         </p>
         <div class="footer-socials">
-          <a href="#facebook" class="soc-btn fb" aria-label="Facebook">f</a>
-          <a href="#instagram" class="soc-btn ig" aria-label="Instagram">ig</a>
+          <a href="https://web.facebook.com/professional_dashboard/" class="soc-btn fb" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/protechytech?bqrl=MTd4ZGlhcGV3dHl3OA%3D%3D&utm_source=qr" class="soc-btn ig" aria-label="Instagram">ig</a>
           <a href="#twitter" class="soc-btn tw" aria-label="X">𝕏</a>
         </div>
       </div>
@@ -434,13 +434,67 @@
       <div class="footer-links-col">
         <h4>Support</h4>
         <ul>
-          <li><a href="mailto:protechy@gmail.com">protechyx@gmail.com</a></li>
+          <li>
+            <button type="button" class="footer-email-trigger" data-open-support-modal>
+              protechyx@gmail.com
+            </button>
+          </li>
           <li><a href="#">Partner With Us</a></li>
-          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#privacy">Privacy Policy</a></li>
         </ul>
       </div>
+
     </div>
   </footer>
+  
+  <!-- Support Contact Modal (Web3Forms) -->
+  <div id="supportContactModal" class="support-modal-backdrop" aria-hidden="true">
+    <div
+      class="support-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="supportModalTitle"
+    >
+      <button
+        type="button"
+        id="closeSupportModal"
+        class="support-modal-close"
+        aria-label="Close contact form"
+      >
+        &times;
+      </button>
+
+      <h3 id="supportModalTitle">Contact PROTECHY Support</h3>
+      <p class="support-modal-sub">
+        Have a question about our programmes or partnerships? Send a direct message to our team.
+      </p>
+
+      <form id="footerSupportForm" class="support-modal-form" novalidate>
+        <div class="support-field">
+          <label for="supportName">Full Name</label>
+          <input type="text" id="supportName" placeholder="Enter your name" required />
+        </div>
+
+        <div class="support-field">
+          <label for="supportEmail">Email Address</label>
+          <input type="email" id="supportEmail" placeholder="you@example.com" required />
+        </div>
+
+        <div class="support-field">
+          <label for="supportMessage">Message</label>
+          <textarea
+            id="supportMessage"
+            rows="4"
+            placeholder="How can we help you?"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-purple support-submit-btn">Send Message</button>
+        <p id="supportFormStatus" class="support-form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
 
   <script src="index.js"></script>
 </body>

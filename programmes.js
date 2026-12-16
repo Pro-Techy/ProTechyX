@@ -110,3 +110,134 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 });
+
+
+// ==================== FOOTER SUPPORT MODAL (WEB3FORMS) ====================
+  const WEB3FORMS_ACCESS_KEY = '8eb9b543-1477-42f7-80c4-ccffb57bdce7';
+
+  const supportModal = document.getElementById('supportContactModal');
+  const openSupportBtns = document.querySelectorAll('[data-open-support-modal]');
+  const closeSupportBtn = document.getElementById('closeSupportModal');
+  const supportForm = document.getElementById('footerSupportForm');
+  const supportStatus = document.getElementById('supportFormStatus');
+
+  function openSupportModal() {
+    if (!supportModal) return;
+    supportModal.classList.add('open');
+    supportModal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    const firstInput = supportModal.querySelector('input');
+    if (firstInput) firstInput.focus();
+  }
+
+  function closeSupportModal() {
+    if (!supportModal) return;
+    supportModal.classList.remove('open');
+    supportModal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  openSupportBtns.forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      openSupportModal();
+    });
+  });
+
+  if (closeSupportBtn) {
+    closeSupportBtn.addEventListener('click', closeSupportModal);
+  }
+
+  if (supportModal) {
+    supportModal.addEventListener('click', (e) => {
+      if (e.target === supportModal) closeSupportModal();
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && supportModal && supportModal.classList.contains('open')) {
+      closeSupportModal();
+    }
+  });
+
+  if (supportForm && supportStatus) {
+    const sSubmitBtn = supportForm.querySelector('button[type="submit"]');
+    const defaultSBtnText = sSubmitBtn ? sSubmitBtn.textContent : 'Send Message';
+
+    supportForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const sName = document.getElementById('supportName');
+      const sEmail = document.getElementById('supportEmail');
+      const sMessage = document.getElementById('supportMessage');
+
+      const nameVal = sName.value.trim();
+      const emailVal = sEmail.value.trim();
+      const msgVal = sMessage.value.trim();
+      const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal);
+
+      sName.classList.toggle('input-error', !nameVal);
+      sEmail.classList.toggle('input-error', !validEmail);
+      sMessage.classList.toggle('input-error', !msgVal);
+
+      if (!nameVal || !validEmail || !msgVal) {
+        supportStatus.className = 'support-form-status error';
+        supportStatus.textContent = 'Please fill in your name, a valid email, and your message.';
+        return;
+      }
+
+      if (sSubmitBtn) {
+        sSubmitBtn.disabled = true;
+        sSubmitBtn.textContent = 'Sending...';
+      }
+      supportStatus.className = 'support-form-status';
+      supportStatus.textContent = '';
+
+      try {
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: JSON.stringify({
+            access_key: WEB3FORMS_ACCESS_KEY,
+            subject: `New Support Message from ${nameVal} — PROTECHY TECHNOLOGY`,
+            from_name: 'PROTECHY TECHNOLOGY Support',
+            replyto: emailVal.toLowerCase(),
+            Name: nameVal,
+            'Sender Email': emailVal.toLowerCase(),
+            Message: msgVal,
+          }),
+        });
+
+        const result = await response.json();
+        if (!response.ok || !result.success) {
+          throw new Error(result.message || 'Submission failed');
+        }
+
+        supportStatus.className = 'support-form-status success';
+        supportStatus.textContent = 'Message sent! Our support team will reply to your email shortly.';
+        supportForm.reset();
+
+        setTimeout(() => {
+          supportStatus.textContent = '';
+          supportStatus.className = 'support-form-status';
+          closeSupportModal();
+        }, 1800);
+      } catch (err) {
+        console.error('Footer support form error:', err);
+        supportStatus.className = 'support-form-status error';
+        supportStatus.textContent = 'Unable to send right now. Please check your connection and try again.';
+      } finally {
+        if (sSubmitBtn) {
+          sSubmitBtn.disabled = false;
+          sSubmitBtn.textContent = defaultSBtnText;
+        }
+      }
+    });
+
+    supportForm.querySelectorAll('input, textarea').forEach((el) => {
+      el.addEventListener('input', () => el.classList.remove('input-error'));
+    });
+  }

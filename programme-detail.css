@@ -634,13 +634,212 @@ img {
   gap: 10px;
 }
 
-.footer-links-col a {
+.footer-links-col a,
+.footer-links-col .footer-email-trigger {
+  display: inline-block;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font-family: inherit;
   font-size: 0.82rem;
+  font-weight: 400;
+  line-height: 1.6;
   color: var(--gray-text);
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s var(--ease-out);
 }
 
-.footer-links-col a:hover {
+.footer-links-col a:hover,
+.footer-links-col .footer-email-trigger:hover {
   color: var(--purple-primary);
+  text-decoration: none;
+}
+
+/* ==================== SUPPORT MODAL ==================== */
+.support-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
+}
+
+.support-modal-backdrop.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.support-modal {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  background: #ffffff;
+  color: #1e293b;
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.25);
+  transform: translateY(10px) scale(0.98);
+  transition: transform 0.22s ease;
+}
+
+.support-modal-backdrop.open .support-modal {
+  transform: translateY(0) scale(1);
+}
+
+.support-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: #64748b;
+  cursor: pointer;
+  padding: 0;
+  border-radius: 8px;
+}
+
+.support-modal-close:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.support-modal h3 {
+  margin: 0 0 6px;
+  padding-right: 36px;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  color: #0f172a;
+  overflow-wrap: break-word;
+}
+
+.support-modal-sub {
+  margin: 0 0 18px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #475569;
+}
+
+.support-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.support-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.support-field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.support-field input,
+.support-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 0.92rem;
+  color: #0f172a;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  resize: vertical;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.support-field input:focus,
+.support-field textarea:focus {
+  outline: none;
+  border-color: var(--purple-primary, #632ceb);
+  box-shadow: 0 0 0 3px rgba(99, 44, 235, 0.14);
+}
+
+.support-field .input-error {
+  border-color: #dc2626;
+}
+
+.support-submit-btn {
+  width: 100%;
+  margin-top: 4px;
+  padding: 11px 16px;
+  cursor: pointer;
+}
+
+.support-form-status {
+  margin: 2px 0 0;
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
+.support-form-status.success {
+  color: #15803d;
+}
+
+.support-form-status.error {
+  color: #dc2626;
+}
+
+@media (max-width: 400px) {
+  .support-modal-backdrop {
+    padding: 12px;
+  }
+
+  .support-modal {
+    max-height: calc(100dvh - 24px);
+    padding: 20px 16px;
+    border-radius: 14px;
+  }
+
+  .support-modal-close {
+    top: 12px;
+    right: 12px;
+    width: 30px;
+    height: 30px;
+    font-size: 1.35rem;
+  }
+
+  .support-modal h3 {
+    font-size: 1.08rem;
+    padding-right: 34px;
+  }
+
+  .support-modal-sub {
+    font-size: 0.82rem;
+    margin-bottom: 14px;
+  }
+
+  .support-modal-form {
+    gap: 10px;
+  }
+
+  .support-field input,
+  .support-field textarea {
+    padding: 9px 10px;
+    font-size: 0.86rem;
+  }
 }
 
 /* ==================== SCROLL REVEAL ANIMATIONS ==================== */

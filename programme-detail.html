@@ -221,8 +221,8 @@
             Empowering the next generation of tech leaders through accessible, high quality computer science education.
           </p>
           <div class="footer-socials">
-            <a href="#facebook" class="soc-btn fb" aria-label="Facebook">f</a>
-            <a href="#instagram" class="soc-btn ig" aria-label="Instagram">ig</a>
+            <a href="https://web.facebook.com/professional_dashboard/" class="soc-btn fb" aria-label="Facebook">f</a>
+            <a href="https://www.instagram.com/protechytech?bqrl=MTd4ZGlhcGV3dHl3OA%3D%3D&utm_source=qr" class="soc-btn ig" aria-label="Instagram">ig</a>
             <a href="#twitter" class="soc-btn tw" aria-label="X">𝕏</a>
           </div>
         </div>
@@ -243,16 +243,70 @@
           </ul>
         </div>
 
-        <div class="footer-links-col">
-          <h4>Support</h4>
-          <ul>
-            <li><a href="mailto:protechyx@gmail.com">protechyx@gmail.com</a></li>
-            <li><a href="#">Partner With Us</a></li>
-            <li><a href="#privacy">Privacy Policy</a></li>
-          </ul>
-        </div>
+      <div class="footer-links-col">
+        <h4>Support</h4>
+        <ul>
+          <li>
+            <button type="button" class="footer-email-trigger" data-open-support-modal>
+              protechyx@gmail.com
+            </button>
+          </li>
+          <li><a href="#">Partner With Us</a></li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+        </ul>
       </div>
-    </footer>
+
+    </div>
+  </footer>
+  
+  <!-- Support Contact Modal (Web3Forms) -->
+  <div id="supportContactModal" class="support-modal-backdrop" aria-hidden="true">
+    <div
+      class="support-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="supportModalTitle"
+    >
+      <button
+        type="button"
+        id="closeSupportModal"
+        class="support-modal-close"
+        aria-label="Close contact form"
+      >
+        &times;
+      </button>
+
+      <h3 id="supportModalTitle">Contact PROTECHY Support</h3>
+      <p class="support-modal-sub">
+        Have a question about our programmes or partnerships? Send a direct message to our team.
+      </p>
+
+      <form id="footerSupportForm" class="support-modal-form" novalidate>
+        <div class="support-field">
+          <label for="supportName">Full Name</label>
+          <input type="text" id="supportName" placeholder="Enter your name" required />
+        </div>
+
+        <div class="support-field">
+          <label for="supportEmail">Email Address</label>
+          <input type="email" id="supportEmail" placeholder="you@example.com" required />
+        </div>
+
+        <div class="support-field">
+          <label for="supportMessage">Message</label>
+          <textarea
+            id="supportMessage"
+            rows="4"
+            placeholder="How can we help you?"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-purple support-submit-btn">Send Message</button>
+        <p id="supportFormStatus" class="support-form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
 
   <script src="programme-detaiil.js"></script>
 </body>
