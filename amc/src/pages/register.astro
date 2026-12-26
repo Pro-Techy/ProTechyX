@@ -1,0 +1,10 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import EnquiryForm from '../components/EnquiryForm.jsx';
+const programme = Astro.url.searchParams.get('programme') || '';
+const level = Astro.url.searchParams.get('level') || '';
+---
+<SiteLayout title="Student registration | Adura Music Consult" description="Register your interest in music lessons with Adura Music Consult.">
+  <section class="page-hero"><div class="wrap"><div class="eyebrow">Student registration</div><h1>Take your first step<br />with Adura.</h1><p class="sub">Tell us about the learner and what they hope to learn. Our team will follow up to discuss placement and class availability.</p></div></section>
+  <section class="page-body"><div class="wrap"><div class="form-page"><h2 style="font-size:1.8rem">Learner and family details</h2><p class="muted">This form prepares a WhatsApp message for AMC. It does not store personal information online yet.</p><EnquiryForm client:load initialInterest={programme ? 'Music lessons' : ''} /><p class="tiny">Age levels are guides only. We’ll consider experience, ability and learning needs before confirming a placement. If you’re under 18, a parent or guardian should submit this enquiry.</p>{level && <p class="portal-notice">You selected the {level} package as a starting point. Final placement is confirmed with AMC.</p>}</div></div></section>
+</SiteLayout>

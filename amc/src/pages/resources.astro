@@ -1,0 +1,15 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+const resources = [
+  ['🎼','Solfa & music theory','Friendly reference sheets for the building blocks of music.'],
+  ['📓','Practice guides','Simple routines to help learners practise between lessons.'],
+  ['📚','E-books & learning PDFs','Downloadable music learning material for students and families.'],
+  ['🎧','Online lessons','Recorded and structured courses can live in the learning library.'],
+  ['🎹','Instrument guides','Helpful starting points for choosing and caring for instruments.'],
+  ['📝','Exam preparation','Guided preparation resources for music assessments.'],
+];
+---
+<SiteLayout title="Music resources | Adura Music Consult" description="Learning guides, music theory and practice resources from Adura Music Consult.">
+  <section class="page-hero"><div class="wrap"><div class="eyebrow">Learn between lessons</div><h1>Music resources<br />for your journey.</h1><p class="sub">A growing library of practice guides, theory resources and helpful learning material.</p></div></section>
+  <section class="page-body"><div class="wrap"><div class="portal-notice"><b>Library setup:</b> these are the resource categories from the brief. Individual downloads and paid access can be added once AMC chooses the first materials to publish.</div><div class="resource-grid" style="margin-top:24px">{resources.map(([icon,title,desc])=><article class="resource"><div class="icon">{icon}</div><h3>{title}</h3><p>{desc}</p><a class="textlink" href="/register">Ask about learning material ↗</a></article>)}</div></div></section>
+</SiteLayout>

@@ -1,0 +1,8 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import PortalPreview from '../components/PortalPreview.jsx';
+---
+<SiteLayout title="Student portal | Adura Music Consult" description="Student learning dashboard preview for Adura Music Consult.">
+  <section class="page-hero"><div class="wrap"><div class="eyebrow">Your learning space</div><h1>Student portal.</h1><p class="sub">A home for your timetable, lesson notes, learning materials and progress.</p></div></section>
+  <section class="page-body"><div class="wrap"><PortalPreview client:load /></div></section>
+</SiteLayout>
