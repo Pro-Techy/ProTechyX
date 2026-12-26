@@ -1,0 +1,8 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import ProductGrid from '../components/ProductGrid.jsx';
+---
+<SiteLayout title="Music shop | Adura Music Consult" description="Browse musical instruments and accessories available through Adura Music Consult.">
+  <section class="page-hero"><div class="wrap"><div class="eyebrow">The Adura shop</div><h1>Tools for your<br />next note.</h1><p class="sub">Explore instruments and accessories. Ask us about availability, price and delivery on WhatsApp.</p></div></section>
+  <section class="page-body"><div class="wrap"><div class="portal-notice"><b>How ordering works:</b> tap the plus on an item to ask about stock and price. Online cart checkout and payment will be connected in the store build phase.</div><h2 style="font-size:1.8rem;margin:30px 0 18px">Featured instruments</h2><ProductGrid client:load /><div class="callout"><b style="color:var(--ink)">Looking for another instrument?</b> Ask about keyboards, guitars, violins, drums, percussion and learning accessories. <a class="textlink" href="https://wa.me/2349075756566">Message AMC ↗</a></div></div></section>
+</SiteLayout>

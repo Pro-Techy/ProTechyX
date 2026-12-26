@@ -1,0 +1,31 @@
+---
+import '../styles/global.css';
+import Navigation from '../components/Navigation.jsx';
+const { title = 'Adura Music Consult', description = 'Raising skilled, disciplined, and spirit-filled musicians.' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#faf8f3" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="topline"><div class="wrap topline-inner"><span>Bridging Skill and Spirit in Music</span><span>Lagos · <a href="https://wa.me/2349075756566">WhatsApp +234 90 7575 6566</a></span></div></div>
+    <Navigation client:load />
+    <slot />
+    <footer class="footer">
+      <div class="wrap foot-top">
+        <div><a class="brand brand-footer" href="/"><img class="brand-logo" src="/images/adura-music-consult-logo.webp" alt="Adura Music Consult" /></a><p>Raising skilled, disciplined and spirit-filled musicians through practical learning and meaningful consulting.</p></div>
+        <div class="foot-links"><div><b>Explore</b><a href="/#about">About AMC</a><a href="/#programmes">Programmes</a><a href="/#choir">Choir consulting</a><a href="/#events">Events</a></div><div><b>Get in touch</b><a href="/register">Student registration</a><a href="/#contact">Partnerships</a><a href="/shop">Instrument enquiries</a><a href="https://instagram.com/aduramusic_consult">Instagram</a></div><div><b>Student area</b><a href="/portal">Student portal</a><a href="/resources">Learning resources</a></div></div>
+      </div>
+      <div class="wrap copyright"><span>© {new Date().getFullYear()} Adura Music Consult</span><span>Bridging Skill and Spirit in Music</span></div>
+    </footer>
+    <a class="whats" href="https://wa.me/2349075756566" aria-label="Chat with Adura Music Consult on WhatsApp">◉</a>
+  </body>
+</html>
